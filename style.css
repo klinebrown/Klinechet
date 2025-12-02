@@ -1,0 +1,250 @@
+/* --- Global Reset and Typography --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5; /* Light grey/off-white background */
+    color: #333; /* Dark text for readability */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #CC0000; /* Primary Red for major headings */
+    border-bottom: 2px solid #CC0000;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h4 {
+    color: #000000; /* Black for sub-headings */
+}
+
+p.subtitle {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* --- Header and Navigation Bar --- */
+header {
+    background-color: #000000; /* Solid Black header */
+    color: white;
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.nav-bar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.8em;
+    color: #FFFFFF; /* White logo text */
+}
+
+/* Navigation Links */
+nav a {
+    color: #FFFFFF; /* White links */
+    text-decoration: none;
+    padding: 8px 15px;
+    margin-left: 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #CC0000; /* Red on hover */
+    color: #FFFFFF;
+}
+
+/* Search Bar in Header */
+.search-bar {
+    flex-grow: 1;
+    max-width: 400px;
+    margin: 0 30px;
+}
+
+.search-bar input[type="text"] {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    color: #333;
+}
+
+/* --- Form and Card Styling --- */
+.form-card, .status-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid #CC0000; /* Red border for emphasis */
+    margin-bottom: 20px;
+}
+
+.form-card h2, .form-card h3 {
+    color: #CC0000;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Form Inputs */
+input[type="text"],
+input[type="number"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+}
+
+/* --- Buttons --- */
+.view-btn, button[type="submit"] {
+    background-color: #CC0000; /* Primary Red button color */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.view-btn:hover, button[type="submit"]:hover {
+    background-color: #990000; /* Darker Red on hover */
+}
+
+/* Secondary Button for actions like 'Edit' or 'Remove' */
+.secondary-btn {
+    background-color: #000000; /* Black secondary button */
+}
+
+.secondary-btn:hover {
+    background-color: #333;
+}
+
+
+/* --- Messages --- */
+.error-message {
+    background-color: #FFCCCC; /* Light red background */
+    color: #CC0000; /* Dark red text */
+    border: 1px solid #CC0000;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.success-message {
+    background-color: #D4EDDA; /* Light green (kept for success, contrast) */
+    color: #155724; 
+    border: 1px solid #C3E6CB;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* --- Gallery/Grid Styling --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.gallery-item {
+    background-color: #FFFFFF;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-details {
+    padding: 15px;
+    text-align: center;
+}
+
+/* Specific button styling adjustments */
+.gallery-details h4 {
+    margin-top: 0;
+    color: #000000;
+}
+
+.sale-info {
+    color: #CC0000 !important; /* Emphasize price with red */
+    font-weight: bold;
+}
+
+/* --- Status Badges (kept for functional differentiation) --- */
+.status-badge { 
+    padding: 4px 8px; 
+    border-radius: 4px; 
+    font-size: 0.8em; 
+    font-weight: bold; 
+    color: white; 
+    margin-left: 10px; 
+}
+.status-badge.pending { background-color: #CC0000; } /* Red for pending/alert */
+.status-badge.completed { background-color: #000000; } /* Black for completed/finished */
+
+/* --- Project Progress / List Styling (For forms and admin views) --- */
+.progress-log {
+    list-style: none;
+    padding: 0;
+}
+
+.progress-item {
+    background-color: #fff;
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.progress-item h5 {
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+/* Admin Card styling overrides */
+.recent-orders-list h3, .recent-projects-list h3 {
+    color: #000000;
+}
